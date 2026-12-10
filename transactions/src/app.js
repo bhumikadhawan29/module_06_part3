@@ -6,6 +6,7 @@ const port = process.env.PORT || 3000;
 const mongoUri = process.env.MONGO_URI || 'mongodb://mongo-transactions:27017';
 const dbName = process.env.DB_NAME || 'transactions_db';
 
+const name = process.env
 app.use(express.json());
 
 // Health
